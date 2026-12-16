@@ -1,0 +1,5 @@
+{
+  "change_description": "Change avatar image cropping in user profile UI",
+  "expected_risk_level": "INSUFFICIENT_EVIDENCE",
+  "note": "Synthetic negative fixture. Do not ingest into the payment knowledge base."
+}

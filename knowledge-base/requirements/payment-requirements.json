@@ -1,0 +1,23 @@
+[
+  {
+    "requirement_id": "REQ-REF-001",
+    "title": "Prevent duplicate refunds",
+    "description": "Duplicate refund requests for the same transaction must be rejected with HTTP 409.",
+    "criticality": "critical",
+    "service_name": "payments"
+  },
+  {
+    "requirement_id": "REQ-REF-002",
+    "title": "Reject refunds exceeding the original amount",
+    "description": "A refund must not exceed the original payment amount. Reject an over-refund request with HTTP 400.",
+    "criticality": "critical",
+    "service_name": "payments"
+  },
+  {
+    "requirement_id": "REQ-PAY-001",
+    "title": "Authenticate payment operations",
+    "description": "Payment and transaction requests require authentication. Reject requests without a valid access token with HTTP 401.",
+    "criticality": "high",
+    "service_name": "payments"
+  }
+]

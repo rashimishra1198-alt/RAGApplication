@@ -1,0 +1,23 @@
+openapi: 3.0.3
+
+info:
+  title: Payment Refund API
+  version: 1.0.0
+
+paths:
+  /payments/{paymentId}/refund:
+    post:
+      summary: Process payment refund
+
+      responses:
+        "200":
+          description: Refund successful
+
+        "400":
+          description: Invalid refund amount
+
+        "409":
+          description: Duplicate refund request
+
+        "404":
+          description: Payment not found

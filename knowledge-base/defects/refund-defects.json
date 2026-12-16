@@ -1,0 +1,16 @@
+[
+  {
+    "id": "BUG-REF-021",
+    "title": "Duplicate refund processed twice",
+    "severity": "Critical",
+    "description": "Same payment was refunded twice.",
+    "resolution": "Added duplicate transaction validation."
+  },
+  {
+    "id": "BUG-REF-034",
+    "title": "Refund status remains pending",
+    "severity": "High",
+    "description": "Refund status was not updated after successful processing.",
+    "resolution": "Fixed refund status synchronization."
+  }
+]

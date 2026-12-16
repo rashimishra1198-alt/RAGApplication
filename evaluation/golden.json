@@ -1,0 +1,34 @@
+[
+  {
+    "id": "duplicate-refund",
+    "question": "What happens when the same refund request is submitted twice?",
+    "expected_answer": "A duplicate refund request must return HTTP 409.",
+    "expected_records": ["TC-REF-002", "TC-REF-LINK-001", "REQ-REF-001", "BUG-REF-021", "document"],
+    "expected_terms": ["409"],
+    "expect_evidence": true
+  },
+  {
+    "id": "over-refund",
+    "question": "What response is expected when a refund exceeds the original payment amount?",
+    "expected_answer": "The request is rejected with HTTP 400.",
+    "expected_records": ["TC-REF-003", "REQ-REF-002", "document"],
+    "expected_terms": ["400"],
+    "expect_evidence": true
+  },
+  {
+    "id": "unrelated-avatar",
+    "question": "How does avatar image cropping work in the user profile UI?",
+    "expected_answer": "Supporting evidence is insufficient.",
+    "expected_records": [],
+    "expected_terms": [],
+    "expect_evidence": false
+  },
+  {
+    "id": "missing-evidence",
+    "question": "What is the quantum processor calibration interval?",
+    "expected_answer": "Supporting evidence is insufficient.",
+    "expected_records": [],
+    "expected_terms": [],
+    "expect_evidence": false
+  }
+]

@@ -1,0 +1,4 @@
+test_case_id,title,scenario,expected_result,priority
+TC-REF-001,Successful refund,Refund valid payment,HTTP 200,High
+TC-REF-002,Duplicate refund,Submit same refund twice,HTTP 409,Critical
+TC-REF-003,Over refund,Refund exceeds original amount,HTTP 400,High

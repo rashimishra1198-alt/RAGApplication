@@ -1,0 +1,2 @@
+Synthetic browser upload fixture.
+Duplicate refund requests must return HTTP 409.

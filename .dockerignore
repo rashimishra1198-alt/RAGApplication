@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv*
+.local
+.git
+**/__pycache__
+qdrant_storage
+frontend/node_modules
+frontend/dist
+evaluation/results
+.pytest_cache

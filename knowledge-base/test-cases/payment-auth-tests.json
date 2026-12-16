@@ -1,0 +1,20 @@
+[
+  {
+    "id": "TC-PAY-001",
+    "test_case_id": "TC-PAY-001",
+    "requirement_id": "REQ-PAY-001",
+    "title": "Reject unauthenticated payment",
+    "scenario": "Submit a payment request without an access token",
+    "expected_result": "HTTP 401",
+    "service_name": "payments"
+  },
+  {
+    "id": "TC-REF-LINK-001",
+    "test_case_id": "TC-REF-LINK-001",
+    "requirement_id": "REQ-REF-001",
+    "title": "Verify refund idempotency",
+    "scenario": "Submit a duplicate refund for the same transaction",
+    "expected_result": "HTTP 409",
+    "service_name": "payments"
+  }
+]
